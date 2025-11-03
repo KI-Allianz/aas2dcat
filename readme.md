@@ -1,4 +1,4 @@
-##General Description
+## General Description
 
 AAS2DCAT Tool is a standalone desktop application developed with Python (PyQt5) for mapping Asset Administration Shell (AAS) models to DCAT-AP JRC datasets and publishing them to the Piveau Hub.
 It is designed to support interoperability between Industry 4.0 asset data and European Data Space cataloging standards.
@@ -17,7 +17,7 @@ Publish the mapped datasets to the Piveau platform via API.
 
 The GUI provides an intuitive way to browse AAS models, configure dataset metadata, and track publication logs in real time.
 
-##Installation & Setup Instructions
+## Installation & Setup Instructions
 🪟 Prerequisites
 
 Windows 10/11 (64-bit)
@@ -73,7 +73,7 @@ Toggle for FA³ST / BaSyx
 
 Buttons for fetching AAS models and creating datasets
 
-##User Instructions
+## User Instructions
 
 Select Server Type:
 Choose FA³ST Server or BaSyx Server using the toggle.
@@ -97,7 +97,7 @@ Click Publish to send datasets to the configured Piveau Hub catalog (aas-dataset
 View Logs:
 The output panel displays success, warnings, or errors for each step.
 
-##Notes
+## Notes
 
 The app includes icons and logos located in the assets/ folder.
 
