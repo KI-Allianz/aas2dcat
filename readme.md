@@ -180,7 +180,7 @@ During this process, progress messages appear in the output window, for example:
 ✅ 3 datasets published successfully.
 ⚠️ 1 dataset already existed.
 
-📜 Step 6 — Review Output Logs
+### 📜 Step 6 — Review Output Logs
 
 All publishing events (successes, warnings, and errors) appear in the log panel at the bottom.
 
@@ -194,7 +194,7 @@ Examples:
 
 You can scroll through or copy logs for review.
 
-💡 Additional Tips
+### 💡 Additional Tips
 🪶 Updating the Repository URLs
 
 You can update or switch repositories at any time. Just re-enter the URLs and click Fetch AAS Models again.
