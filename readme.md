@@ -67,7 +67,7 @@ If you have a prebuilt pyqt.exe file:
 
 2. Run the application:
    ```bash
-    pyqt.exe
+    AAS2DCAT.exe
 
 
 3. The GUI will appear with fields for:
@@ -100,7 +100,7 @@ Depending on your installation method:
 - **If using the standalone executable:**
 
   ```bash
-    dist\pyqt.exe
+    dist\AAS2DCAT.exe
 
 ## ⚙️ Step-by-Step Usage
 ### Step 1 — Select the AAS Server Type
