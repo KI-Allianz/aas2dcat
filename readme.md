@@ -228,3 +228,7 @@ License: CC0 (Public Domain)
 | ⚠️ No AAS models fetched | Invalid repository URL | Verify repository endpoint is reachable |
 | ❌ Icon not visible in .exe | Cache or invalid `.ico` format | Rename icon to `app.ico` and rebuild |
 | ⚙️ SSL certificate errors | Using self-signed HTTPS | Use `verify=False` in code or switch to `http://` |
+
+### Acknowledgment
+
+This tool was developed in the R&D project “KI-Allianz Baden-Württemberg,” sub-project “Data Platform,” funded by the Ministry of Economic Affairs, Labour and Tourism of the State of Baden-Württemberg. The findings and results contribute to the activities of the cooperative KI-Allianz Baden-Württemberg eG.
