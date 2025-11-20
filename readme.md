@@ -43,7 +43,7 @@ DCAT-AP JRC is a specialized application profile of DCAT (Data Catalog Vocabular
 
 - Used by the Piveau ecosystem, including the Piveau Hub.
 
-🧩 Why DCAT-AP JRC in AAS2DCAT?
+### 🧩 Why DCAT-AP JRC in AAS2DCAT?
 
 AAS2DCAT uses DCAT-AP JRC because:
 
