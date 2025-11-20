@@ -35,7 +35,7 @@ The application provides a simple GUI to:
 
 ## 🚀 Installation Instructions
 
-### 🧰 Option 1 — Run from Source Code
+### Option 1 — Run from Source Code
 
 1. **Clone or download** the repository:
    ```bash
@@ -87,9 +87,9 @@ Follow the steps below to use the tool effectively.
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
-### 1️⃣ Launch the Application
+### Launch the Application
 
 Depending on your installation method:
 
@@ -103,7 +103,7 @@ Depending on your installation method:
     dist\pyqt.exe
 
 ## ⚙️ Step-by-Step Usage
-### 🧩 Step 1 — Select the AAS Server Type
+### Step 1 — Select the AAS Server Type
 
 At the top of the interface, select the AAS server you are working with:
 
@@ -113,7 +113,7 @@ At the top of the interface, select the AAS server you are working with:
 
 This selection determines how the application constructs and encodes AAS and submodel URLs.
 
-### 🌐 Step 2 — Enter the URLs
+### Step 2 — Enter the URLs
 
 You need to provide:
 
@@ -131,7 +131,7 @@ Example:
 💡 Tip:
 For BaSyx, always use http:// (not https://) to avoid SSL issues.
 
-### 🧠 Step 3 — Fetch AAS Models
+### Step 3 — Fetch AAS Models
 
 Click the "Fetch AAS Models" button.
 The tool connects to the selected repository and retrieves all available AAS shells.
@@ -142,7 +142,7 @@ The tool connects to the selected repository and retrieves all available AAS she
 
 ✅ Found 5 AAS models in repository.
 
-### 🗂️ Step 4 — Create or Edit Datasets
+### Step 4 — Create or Edit Datasets
 
 Click "Open Dataset Creation Window" to:
 
@@ -158,7 +158,7 @@ When done, click Save Dataset.
 
 💡 Each saved dataset will appear in the internal “Datasets” list, ready for publication.
 
-### ☁️ Step 5 — Publish Datasets to Piveau Hub
+### Step 5 — Publish Datasets to Piveau Hub
 
 1. After creating datasets:
 
@@ -180,7 +180,7 @@ During this process, progress messages appear in the output window, for example:
 ✅ 3 datasets published successfully.
 ⚠️ 1 dataset already existed.
 
-### 📜 Step 6 — Review Output Logs
+###  Step 6 — Review Output Logs
 
 All publishing events (successes, warnings, and errors) appear in the log panel at the bottom.
 
@@ -211,15 +211,15 @@ http://localhost:8081/submodels/aHR0cDovL2gyZ2lnYS9TdWJtb2RlbC9FeGFtcGxl
 
 Each published dataset includes:
 
-AAS shell URL
+- AAS shell URL
 
-Submodel URLs
+- Submodel URLs
 
-Keywords, category, and description
+- Keywords, category, and description
 
-Creator and publisher metadata (Fraunhofer IPA)
 
-License: CC0 (Public Domain)
+
+
 
 🧰 Troubleshooting
 | Problem | Cause | Solution |
@@ -228,6 +228,8 @@ License: CC0 (Public Domain)
 | ⚠️ No AAS models fetched | Invalid repository URL | Verify repository endpoint is reachable |
 | ❌ Icon not visible in .exe | Cache or invalid `.ico` format | Rename icon to `app.ico` and rebuild |
 | ⚙️ SSL certificate errors | Using self-signed HTTPS | Use `verify=False` in code or switch to `http://` |
+
+Creator and publisher metadata (Fraunhofer IPA)
 
 ### Acknowledgment
 
