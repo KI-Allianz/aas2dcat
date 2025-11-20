@@ -39,7 +39,7 @@ The application provides a simple GUI to:
 
 1. **Clone or download** the repository:
    ```bash
-   git clone https://github.com/your-org/AAS2DCAT.git
+   git clone https://gitlab.cc-asp.fraunhofer.de/kia-datenplattform/aas2dcat.git
    cd AAS2DCAT
 
 2. Create and activate a virtual environment:
