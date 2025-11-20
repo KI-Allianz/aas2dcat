@@ -21,6 +21,40 @@ The application provides a simple GUI to:
 - Monitor publication logs in real time
 
 ---
+## 🏛️ About DCAT-AP JRC
+
+DCAT-AP JRC is a specialized application profile of DCAT (Data Catalog Vocabulary) created by the European Commission Joint Research Centre (JRC). It extends the general DCAT-AP standard to support scientific, research, and technical datasets with enhanced metadata requirements.
+
+### 🔍 Key Features of DCAT-AP JRC
+
+- Ensures interoperability between European data portals and scientific datasets.
+
+- Extends metadata fields for:
+
+- Experimental datasets
+
+- Simulation datasets
+
+- Research workflows
+
+- Versioning and provenance
+
+- Supports FAIR principles (Findable, Accessible, Interoperable, Reusable).
+
+- Used by the Piveau ecosystem, including the Piveau Hub.
+
+🧩 Why DCAT-AP JRC in AAS2DCAT?
+
+AAS2DCAT uses DCAT-AP JRC because:
+
+- AAS submodels represent structured technical data.
+
+- JRC profile ensures consistent metadata across EU data spaces.
+
+- It allows mapping AAS semantic identifiers to dataset metadata.
+
+- Piveau Hub expects DCAT-AP JRC–compliant payloads.
+
 
 ## ⚙️ System Requirements
 
